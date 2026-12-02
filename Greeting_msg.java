@@ -1,11 +1,8 @@
 /*
 Problem Statement
 A software application displays a greeting message to users based on the current time.
-
 The application receives two integer values representing the current hour and minute.
-
 Your task is to write a program that determines which greeting message should be displayed based on the given time.
-
 The application follows these rules:
 If the time is before 12:00, display "Good morning!".
 If the time is between 12:00 and 5:59, display "Good afternoon!".
