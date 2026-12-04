@@ -1,4 +1,5 @@
-/*Problem Statement
+/*
+Problem Statement:
 Given an integer as an input, representing the temperature in centigrade. Determine the weather conditions based on the temperature.
 Temperature < 0, then print "Freezing weather".
 Temperature 0 - 9, then print "Very cold weather".
@@ -10,15 +11,11 @@ Temperature >= 40, then print "It's very hot".
 Constraints:
 −100 ≤ T ≤ 100
 
-
 Input:
 The input consists of a single integer T, representing the temperature.
 
 Output:
 The output prints the weather conditions based on the given temperature.
-
-Refer to the sample outputs for the formatting specifications.﻿
-
 
 Sample Test Cases
 Testcase:1
