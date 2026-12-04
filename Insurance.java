@@ -1,4 +1,5 @@
-/*Problem: Health Insurance Premium Calculator
+/*
+Problem Statement:
 An insurance company provides health insurance policies to customers based on their age and selected insurance plan. The insurance 
 premium is calculated according to two age groups: 18 to 30 years and 31 to 60 years. For customers aged between 18 and 30, the premium 
 is ₹500 for choice 1, ₹700 for choice 2, and ₹900 for any other choice. For customers aged between 31 and 60, the premium is ₹700 for 
@@ -36,8 +37,7 @@ Output: 700
 
 Constraints:
 0<=age<=100
-0<choice<=3
-*/
+0<choice<=3*/
 
 import java.util.*;
 class Solution{
