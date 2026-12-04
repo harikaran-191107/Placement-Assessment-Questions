@@ -50,20 +50,23 @@ class Solution{
     public static void main(String[]args){
         Scanner sc=new Scanner(System.in);
         int t=sc.nextInt();
-        if(t>30){
+        if(t>=40){
             System.out.print("It's very hot");
         }
-        else if(t<=30 && t>20){
+        else if(t>=30 && t<=39){
             System.out.print("It's hot");
         }
-        else if(t<=20 && t>10){
+        else if(t>=20 && t<=29){
             System.out.print("Normal in temperature");
         }
-        else if(t<=10 && t>0){
+        else if(t>=10 && t<=19){
             System.out.print("Cold weather");
         }
-        else{
+        else if(t>=0 && t<=9){
             System.out.print("Very cold weather");
+        }
+        else{
+            System.out.print("Freezing weather");
         }
     }
 }
